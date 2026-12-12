@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clear RAM</string>
+    <string name="widget_quick_label">Clear RAM (1×1)</string>
+    <string name="widget_quick_description">Nettoie la RAM et ferme les apps en arrière-plan en un seul appui.</string>
+    <string name="widget_stats_label">Clear RAM + Jauge (2×1)</string>
+    <string name="widget_stats_description">Affiche la RAM en temps réel avec bouton de nettoyage rapide.</string>
+    <string name="accessibility_service_description">Permet à Clear RAM de cliquer automatiquement sur « Forcer l\'arrêt » lorsque Shizuku n\'est pas actif.</string>
+</resources>
